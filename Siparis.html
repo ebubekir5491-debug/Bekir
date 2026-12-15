@@ -8,7 +8,27 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <style>
         @media print { .no-print { display: none !important; } }
-        #order-form { width: 210mm; min-height: 297mm; margin: auto; background: white; padding: 10mm; }
+        #order-form { width: // Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyBfn71r-0WkyN05G0ebQKlp5vzffBjkJ48",
+  authDomain: "ada27-cc4c9.firebaseapp.com",
+  projectId: "ada27-cc4c9",
+  storageBucket: "ada27-cc4c9.firebasestorage.app",
+  messagingSenderId: "170768905698",
+  appId: "1:170768905698:web:0ecc7fffc74879d0bef5bb",
+  measurementId: "G-4N35XBTSVZ"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);; min-height: 297mm; margin: auto; background: white; padding: 10mm; }
         table { width: 100%; border-collapse: collapse; table-layout: fixed; }
         th, td { border: 1px solid black; padding: 4px; word-wrap: break-word; }
         input, select { border: none !important; outline: none !important; background: transparent; width: 100%; font-family: inherit; font-size: inherit; }
@@ -108,13 +128,14 @@
         import { getDatabase, ref, set, get, query, limitToLast, orderByKey } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
 
         const firebaseConfig = {
-            apiKey: "AIzaSyAVUGH6f9XgwY2Izi2PG0mUW_2hoUW_Ywc",
-            authDomain: "adasineklik54-4c11c.firebaseapp.com",
+            apiKey: "AIzaSyBfn71r-0WkyN05G0ebQKlp5vzffBjkJ48",
+            authDomain: "ada27-cc4c9.firebaseapp.com",
             databaseURL: "https://adasineklik54-4c11c-default-rtdb.firebaseio.com",
-            projectId: "adasineklik54-4c11c",
-            storageBucket: "adasineklik54-4c11c.firebasestorage.app",
-            messagingSenderId: "416407042534",
-            appId: "1:416407042534:web:8105a2ac5f87477eff7e27"
+            projectId: "ada27-cc4c9",
+            storageBucket: "ada27-cc4c9.firebasestorage.app",
+            messagingSenderId: "170768905698",
+            appId: "1:170768905698:web:0ecc7fffc74879d0bef5bb",
+            measurementId: "G-4N35XBTSVZ"
         };
 
         const app = initializeApp(firebaseConfig);
